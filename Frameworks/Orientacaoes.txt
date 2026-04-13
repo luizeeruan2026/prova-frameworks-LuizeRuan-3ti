@@ -1,0 +1,15 @@
+Hero
+min-height: 100dvh
+Cor fundo: bg-dark
+1o. botão: btn-outline-light 
+2o. botão: btn-primary
+
+Modelos
+Use o 1o. card
+
+Responsivo
+1 modelo tela pequena
+2 modelos telas médias
+3 modelos telas grandes
+lembrar de usar a classe row
+
